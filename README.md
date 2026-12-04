@@ -66,7 +66,8 @@ There are four consolidated problem sets (each covering two course chapters), po
 
 - **Problem Set 1** (*Potential Outcomes, Randomized Experiments, and Selection on Observables* — Chapters 1–2): [PDF](problem_sets/PS1/problem_set_01.pdf) · [Data: `job_training.csv`](problem_sets/PS1/job_training.csv)  
   *Due Wednesday, December 2, 2026 (deliver in class).*
-- **Problem Set 2** (*Instrumental Variables and Regression Discontinuity Designs* — Chapters 3–4): *coming soon*
+- **Problem Set 2** (*Instrumental Variables and Regression Discontinuity Designs* — Chapters 3–4): [PDF](problem_sets/PS2/problem_set_02.pdf) · [RD Data: `drinking_age.csv`](problem_sets/PS2/drinking_age.csv) · [IV Data: `family_size.csv`](problem_sets/PS2/family_size.csv)  
+  *Due Wednesday, December 9, 2026, at 9:00 AM. Submit the 6 starred (`*`) exercises (Problems 2\*, 3\*, 5\*, 7\*, 8\*, and 12\*).*
 - **Problem Set 3** (*Difference-in-Differences and Event Studies* — Chapters 5–6): *coming soon*
 - **Problem Set 4** (*Synthetic Control, Diagnostics, and Research Design* — Chapters 7–8): *coming soon*
 

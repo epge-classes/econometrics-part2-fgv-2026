@@ -177,9 +177,13 @@
             <span class="num">02</span>
             <span class="item-body">
               <span class="ttl">Instrumental Variables and Regression Discontinuity Designs</span>
-              <span class="desc">Chapters 3–4</span>
+              <span class="desc">Chapters 3–4 · <strong>Due <time datetime="2026-12-09T09:00">Wednesday, December 9, 2026, 9:00 AM</time></strong> · Submit the 6 starred (*) exercises (Problems 2*, 3*, 5*, 7*, 8*, and 12*)</span>
             </span>
-            <span class="soon">coming soon</span>
+            <span class="links">
+              <a href="problem_sets/PS2/problem_set_02.pdf" class="pill">PDF<span class="visually-hidden"> — Problem Set 2</span></a>
+              <a href="problem_sets/PS2/drinking_age.csv" class="pill" download>RD Data (CSV)<span class="visually-hidden"> — drinking_age.csv for Problem Set 2, Problem 12*</span></a>
+              <a href="problem_sets/PS2/family_size.csv" class="pill" download>IV Data (CSV)<span class="visually-hidden"> — family_size.csv for Problem Set 2, Problem 6</span></a>
+            </span>
           </li>
           <li>
             <span class="num">03</span>
@@ -256,6 +260,122 @@
               <tr>
                 <td><code>re78</code></td>
                 <td>Post-program earnings in 1978 (US dollars, outcome variable)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+
+      <details class="codebook">
+        <summary>Dataset codebook: <code>drinking_age.csv</code> (Problem Set 2, Problem 12*)</summary>
+        <div class="codebook-content">
+          <p>48 one-month age cells covering US young adults aged 19 to 23. All outcome variables are death rates per 100,000 person-years. Comma-separated with header row.</p>
+          <table>
+            <caption>Variables in <code>drinking_age.csv</code></caption>
+            <thead>
+              <tr>
+                <th scope="col">Variable</th>
+                <th scope="col">Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>agecell</code></td>
+                <td>Age at the midpoint of the one-month cell, in years</td>
+              </tr>
+              <tr>
+                <td><code>all</code></td>
+                <td>Deaths from all causes</td>
+              </tr>
+              <tr>
+                <td><code>mva</code></td>
+                <td>Motor vehicle accidents</td>
+              </tr>
+              <tr>
+                <td><code>suicide</code></td>
+                <td>Suicide</td>
+              </tr>
+              <tr>
+                <td><code>homicide</code></td>
+                <td>Homicide</td>
+              </tr>
+              <tr>
+                <td><code>alcohol</code></td>
+                <td>Alcohol-related causes (e.g., alcohol poisoning)</td>
+              </tr>
+              <tr>
+                <td><code>drugs</code></td>
+                <td>Drug-related causes</td>
+              </tr>
+              <tr>
+                <td><code>internal</code></td>
+                <td>Internal causes (diseases)</td>
+              </tr>
+              <tr>
+                <td><code>external</code>, <code>other_external</code></td>
+                <td>All external causes; external causes not listed separately above</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+
+      <details class="codebook">
+        <summary>Dataset codebook: <code>family_size.csv</code> (Problem Set 2, Problem 6 — practice)</summary>
+        <div class="codebook-content">
+          <p>394,840 mothers aged 21–35 with at least two children from the 1980 US Census. Comma-separated with header row.</p>
+          <table>
+            <caption>Variables in <code>family_size.csv</code></caption>
+            <thead>
+              <tr>
+                <th scope="col">Variable</th>
+                <th scope="col">Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>morekids</code></td>
+                <td>1 if the mother has more than two children; 0 if exactly two</td>
+              </tr>
+              <tr>
+                <td><code>samesex</code></td>
+                <td>1 if the first two children are of the same sex; 0 otherwise</td>
+              </tr>
+              <tr>
+                <td><code>boys2</code>, <code>girls2</code></td>
+                <td>1 if the first two children are both boys; 1 if both girls</td>
+              </tr>
+              <tr>
+                <td><code>boy1st</code>, <code>boy2nd</code></td>
+                <td>1 if the first (second) child is a boy</td>
+              </tr>
+              <tr>
+                <td><code>age</code>, <code>agefst</code></td>
+                <td>Mother's age and age at first birth (in years)</td>
+              </tr>
+              <tr>
+                <td><code>educ</code></td>
+                <td>Mother's years of schooling</td>
+              </tr>
+              <tr>
+                <td><code>black</code>, <code>hisp</code>, <code>othrace</code></td>
+                <td>Race/ethnicity indicators (white is the omitted group)</td>
+              </tr>
+              <tr>
+                <td><code>married</code></td>
+                <td>1 if married once, spouse present, first child born within marriage</td>
+              </tr>
+              <tr>
+                <td><code>worked</code></td>
+                <td>1 if the mother worked for pay in 1979</td>
+              </tr>
+              <tr>
+                <td><code>weeks</code>, <code>hours</code></td>
+                <td>Weeks worked and usual weekly hours worked in 1979</td>
+              </tr>
+              <tr>
+                <td><code>labinc</code></td>
+                <td>Annual labor income in 1979 (in 1995 US dollars)</td>
               </tr>
             </tbody>
           </table>

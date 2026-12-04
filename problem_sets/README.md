@@ -24,3 +24,44 @@ Numbered references to tables, figures, equations, sections, and results in the 
 | `nodegree` | 1 if no high-school degree |
 | `re74`, `re75` | Earnings in 1974 and 1975 (before the program), US dollars |
 | `re78` | Earnings in 1978 (after the program), US dollars |
+
+## Problem Set 2 — Instrumental Variables and Regression Discontinuity Designs (Chapters 3–4)
+
+- **Due date:** Wednesday, December 9, 2026, at 9:00 AM
+- **Submission rule:** Submit the 6 exercises marked with `*` (Problems 2\*, 3\*, 5\*, 7\*, 8\*, and 12\*). The remaining 6 exercises are recommended for practice.
+- **PDF:** [`PS2/problem_set_02.pdf`](PS2/problem_set_02.pdf)
+- **Data:** [`PS2/drinking_age.csv`](PS2/drinking_age.csv) (Problem 12\*, required) · [`PS2/family_size.csv`](PS2/family_size.csv) (Problem 6, practice)
+
+### Codebook: `drinking_age.csv` (Problem Set 2, Problem 12\*)
+
+48 one-month age cells covering US young adults aged 19–23. All outcome variables are death rates per 100,000 person-years. Comma-separated with variable names in the first row.
+
+| Variable | Description |
+|---|---|
+| `agecell` | Age at the midpoint of the one-month cell, in years |
+| `all` | Deaths from all causes |
+| `mva` | Motor vehicle accidents |
+| `suicide` | Suicide |
+| `homicide` | Homicide |
+| `alcohol` | Alcohol-related causes (for example, alcohol poisoning) |
+| `drugs` | Drug-related causes |
+| `internal` | Internal causes (diseases) |
+| `external`, `other_external` | All external causes; external causes not listed separately above |
+
+### Codebook: `family_size.csv` (Problem Set 2, Problem 6 — practice)
+
+394,840 mothers aged 21–35 with at least two children, from the 1980 US Census. Comma-separated with variable names in the first row.
+
+| Variable | Description |
+|---|---|
+| `morekids` | 1 if the mother has more than two children; 0 if exactly two |
+| `samesex` | 1 if her first two children are of the same sex; 0 otherwise |
+| `boys2`, `girls2` | 1 if her first two children are both boys; both girls |
+| `boy1st`, `boy2nd` | 1 if the first (second) child is a boy |
+| `age`, `agefst` | Mother's age and age at first birth (in years) |
+| `educ` | Mother's years of schooling |
+| `black`, `hisp`, `othrace` | Race/ethnicity indicators (white is the omitted group) |
+| `married` | 1 if married once, spouse present, first child born within marriage |
+| `worked` | 1 if the mother worked for pay in 1979 |
+| `weeks`, `hours` | Weeks worked and usual hours worked per week in 1979 |
+| `labinc` | Labor income in 1979, in 1995 US dollars |
