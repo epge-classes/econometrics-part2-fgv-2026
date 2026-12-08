@@ -7,6 +7,7 @@ Numbered references to tables, figures, equations, sections, and results in the 
 - **Due date:** Wednesday, December 2, 2026 (deliver in class)
 - **PDF:** [`PS1/problem_set_01.pdf`](PS1/problem_set_01.pdf)
 - **Data:** [`PS1/job_training.csv`](PS1/job_training.csv)
+- **Solutions:** [`PS1/solutions_ps1.pdf`](PS1/solutions_ps1.pdf)
 
 ### Codebook: `job_training.csv` (Problem Set 1, Problem 10)
 
