@@ -28,7 +28,7 @@ Numbered references to tables, figures, equations, sections, and results in the 
 
 ## Problem Set 2 — Instrumental Variables and Regression Discontinuity Designs (Chapters 3–4)
 
-- **Due date:** Wednesday, December 9, 2026, at 9:00 AM
+- **Due date:** Friday, December 11, 2026, at 9:00 AM
 - **Submission rule:** Submit the 6 exercises marked with `*` (Problems 2\*, 3\*, 5\*, 7\*, 8\*, and 12\*). The remaining 6 exercises are recommended for practice.
 - **PDF:** [`PS2/problem_set_02.pdf`](PS2/problem_set_02.pdf)
 - **Data:** [`PS2/drinking_age.csv`](PS2/drinking_age.csv) (Problem 12\*, required) · [`PS2/family_size.csv`](PS2/family_size.csv) (Problem 6, practice)
