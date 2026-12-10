@@ -66,3 +66,8 @@ Numbered references to tables, figures, equations, sections, and results in the 
 | `worked` | 1 if the mother worked for pay in 1979 |
 | `weeks`, `hours` | Weeks worked and usual hours worked per week in 1979 |
 | `labinc` | Labor income in 1979, in 1995 US dollars |
+
+## Problem Set 3 — Difference-in-Differences and Event Studies (Chapters 5–6)
+
+- **PDF:** [`PS3/problem_set_03.pdf`](PS3/problem_set_03.pdf)
+- **Solutions:** [`PS3/solutions_ps3.pdf`](PS3/solutions_ps3.pdf)
