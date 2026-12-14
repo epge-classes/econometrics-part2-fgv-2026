@@ -10,6 +10,7 @@ Repository for the second half of Econometrics I (*Econometrics and Causal Infer
   <tr><td><b>Website</b></td><td><a href="https://epge-classes.github.io/econometrics-part2-fgv-2026/">epge-classes.github.io/econometrics-part2-fgv-2026</a></td></tr>
   <tr><td><b>Syllabus</b></td><td><a href="syllabus/Syllabus_Econometrics_and_Causal_Inference_EPGE_2026.pdf">Syllabus (PDF)</a></td></tr>
   <tr><td><b>Lecture Notes</b></td><td><a href="notes/Econometrics_and_Causal_Inference.pdf">Econometrics and Causal Inference (PDF)</a></td></tr>
+  <tr><td><b>Mind Map (Ch. 1–6)</b></td><td><a href="notes/Causal_Inference_Mind_Map_Ch1_6.pdf">Mapa Mental — Inferência Causal (PDF)</a></td></tr>
 </table>
 
 ## Learning Goals
@@ -32,8 +33,8 @@ By the end of the course, you should be able to:
 | 2 | **Randomized Experiments and Selection on Observables** — Randomization; inference and balance; regression adjustment; propensity score, IPW, AIPW, and matching | 2h30 | [Slides](slides/Lecture_02_Randomized_Experiments_Selection_on_Observables.pdf) · [Notes](notes/Econometrics_and_Causal_Inference.pdf#page=28) |
 | 3 | **Instrumental Variables and LATE** — Instrument validity; first stage; Wald and 2SLS; compliers and LATE; weak instruments | 3h00 | [Slides](slides/Lecture_03_Instrumental_Variables_and_LATE.pdf) · [Notes](notes/Econometrics_and_Causal_Inference.pdf#page=40) |
 | 4 | **Regression Discontinuity Designs** — Sharp and fuzzy RD; local polynomial estimation; bandwidth choice; bias correction; manipulation and diagnostic tests | 2h30 | [Slides](slides/Lecture_04_Regression_Discontinuity_Designs.pdf) · [Notes](notes/Econometrics_and_Causal_Inference.pdf#page=50) |
-| 5 | **Difference-in-Differences: Foundations** — Two-group/two-period setup; parallel trends; event studies; inference and serial correlation | 2h00 | [Notes](notes/Econometrics_and_Causal_Inference.pdf#page=60) |
-| 6 | **Modern Difference-in-Differences and Event Studies** — Staggered adoption; TWFE limitations; Goodman–Bacon decomposition; group-time ATT; modern event studies | 3h00 | [Notes](notes/Econometrics_and_Causal_Inference.pdf#page=69) |
+| 5 | **Difference-in-Differences: Foundations** — Two-group/two-period setup; parallel trends; event studies; inference and serial correlation | 2h00 | [Slides](slides/Lecture_05_Difference_in_Differences_Foundations.pdf) · [Notes](notes/Econometrics_and_Causal_Inference.pdf#page=60) |
+| 6 | **Modern Difference-in-Differences and Event Studies** — Staggered adoption; TWFE limitations; Goodman–Bacon decomposition; group-time ATT; modern event studies | 3h00 | [Slides](slides/Lecture_06_Modern_Difference_in_Differences_and_Event_Studies.pdf) · [Notes](notes/Econometrics_and_Causal_Inference.pdf#page=69) |
 | 7 | **Synthetic Control and Comparative Case Studies** — Synthetic control construction; donor pool; pre-treatment fit; placebos; extensions and links to DiD | 2h00 | [Notes](notes/Econometrics_and_Causal_Inference.pdf#page=81) |
 | 8 | **Diagnostics, Sensitivity Analysis, Robustness, and Research Design** — Identification robustness; placebos; sensitivity analysis; cluster inference; external validity; design audit | 2h30 | [Notes](notes/Econometrics_and_Causal_Inference.pdf#page=91) |
 
@@ -44,6 +45,7 @@ Course materials, chapter links, and problem sets are available on the [course w
 The primary reference is the course monograph, organized around the eight units above:
 
 - Pinho Neto, V. R. (2026). [*Econometrics and Causal Inference*](notes/Econometrics_and_Causal_Inference.pdf). Graduate Lecture Notes, FGV EPGE.
+- [*Mapa Mental — Inferência Causal (Capítulos 1–6)*](notes/Causal_Inference_Mind_Map_Ch1_6.pdf) — Visual synthesis of methods, estimands, counterfactuals, and identifying assumptions.
 
 Complementary textbooks:
 
